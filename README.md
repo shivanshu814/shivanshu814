@@ -1,68 +1,92 @@
-<div align="center">
-
 # Shivanshu Pathak
 
-**Software engineer & founder. I build distributed systems for fintech, Web3, and AI —**
-**and I care about the parts you don't see: reliability, observability, and year two of maintenance.**
+### Software Engineer | C++ | Go | Distributed Systems | Performance Engineering
 
-[LinkedIn](https://linkedin.com/in/shivanshu814) · [X / Twitter](https://twitter.com/Shivanshu814) · [Medium](https://medium.com/@shivanshupathak814) · [Email](mailto:shivanshu814pathak@gmail.com)
+I build backend systems and infrastructure for fintech, financial applications, and distributed platforms.
 
-</div>
+My engineering interests are increasingly focused on the lower layers of software: memory management, concurrency, CPU architecture, networking, and performance optimization.
 
-<br/>
+Currently exploring the engineering behind high-frequency trading systems, quantitative infrastructure, and low-latency computing.
 
-## Currently
+[LinkedIn](https://linkedin.com/in/shivanshu814) · [GitHub](https://github.com/shivanshu814) · [X](https://twitter.com/Shivanshu814) · [Medium](https://medium.com/@shivanshupathak814) · [Email](mailto:shivanshu814pathak@gmail.com)
 
-**Software Engineer · [Kryptos](https://kryptos.io)** — Göteborg, Sweden
-Enterprise crypto accounting and tax. I work on high-volume, multi-chain transaction ingestion and the compliance engine that turns messy on-chain data into audit-ready numbers.
+---
 
-## What I've shipped
+## Engineering Focus
 
-Systems that ran in production with real users and real money — not technologies I've merely touched:
+- **Systems Programming** — C++, memory management, data structures, and operating systems.
+- **Performance Engineering** — CPU cache behavior, profiling, memory allocation, and optimization.
+- **Concurrency** — Multithreading, atomic operations, synchronization, and lock-free programming.
+- **Distributed Systems** — Event-driven architectures, fault tolerance, idempotency, and reliable processing.
+- **Networking** — TCP/IP, UDP, WebSockets, and efficient message processing.
+- **Financial Infrastructure** — Fintech platforms, transaction processing, and trading-related systems.
 
-- **Identity at scale** — OIDC/OAuth2 platforms: token lifecycles, session security, multi-tenant SSO.
-- **Event-driven microservices** — ordered, idempotent, replayable pipelines that survive partial failure.
-- **Crypto compliance tooling** — deterministic cost-basis and tax computation over inconsistent multi-chain data.
-- **AI-powered automation** — NLP and LLM pipelines with evals and fallbacks, built to ship rather than demo.
-- **Solana programs** — Anchor/Rust on mainnet, where a bug is a financial event.
+## Current Research Interests
 
-## How I work
+I'm particularly interested in understanding how performance-critical systems are designed and optimized.
 
-- **Boring technology, chosen deliberately.** Novelty is a cost; I spend it only where it buys leverage.
-- **Design for the failure case first.** The happy path is easy — retries, idempotency, and backpressure are the actual design.
-- **Observability is a feature.** If you can't see it in a dashboard at 3 a.m., it isn't done.
-- **Code is read far more than it's written.** I optimize for the next engineer, including future me.
+Areas I'm exploring:
 
-## Toolbox
+- Low-latency C++ architecture
+- High-frequency trading infrastructure
+- Limit order books and matching engines
+- CPU cache optimization and memory locality
+- Lock-free data structures
+- Market data processing
+- Network latency and packet processing
+- Quantitative trading infrastructure
 
-| Area      | Daily drivers                               | Also fluent                    |
-| --------- | ------------------------------------------- | ------------------------------ |
-| Languages | TypeScript, Python, Go                      | Rust, C++, SQL, Bash           |
-| Backend   | Node.js, FastAPI, NestJS                    | Gin, tRPC, GraphQL, WebSockets |
-| Frontend  | React, Next.js                              | Vue 3, React Native            |
-| Data      | PostgreSQL, Redis                           | MongoDB, TimescaleDB           |
-| Infra     | AWS, Docker, Kubernetes, Terraform          | GCP, GitHub Actions            |
-| AI / ML   | OpenAI & Anthropic APIs, LangChain, PyTorch | scikit-learn, OpenCV           |
-| Web3      | Solana (Anchor / Rust), Web3.js             | Ethereum                       |
+## Technical Stack
 
-<sub>Background: 5+ years in production software · CGPA 9.3/10 · Amazon ML Summer School · Certified Network Defender · 4★ CodeChef</sub>
+| Area | Technologies |
+|---|---|
+| Languages | C++, Go, TypeScript, Python |
+| Systems | Linux, Multithreading, Atomics, Memory Management |
+| Backend | Go, Node.js, FastAPI, NestJS |
+| Networking | TCP/IP, UDP, WebSockets, REST |
+| Databases | PostgreSQL, Redis, MongoDB |
+| Messaging | Kafka, BullMQ |
+| Infrastructure | AWS, Docker, Kubernetes, Terraform |
+| Web3 | Solana, Anchor, Rust, Web3.js |
+| AI / ML | PyTorch, OpenAI APIs, Anthropic APIs |
 
-## Selected open source
+## Selected Open Source
 
-A few things I've built in public — small, focused tools that solve a real problem:
+A selection of tools and systems I've developed:
 
-- **[SolSyncer](https://github.com/shivanshu814/SolSyncer)** · TypeScript — A bridge between on-chain Solana events and off-chain job execution via BullMQ, for DeFi protocols that need reliable real-time data processing.
-- **[dreamingai-mcp-server](https://github.com/shivanshu814/dreamingai-mcp-server)** · TypeScript — MCP server exposing an enterprise AI assistant's conversations, agents, and models over the Model Context Protocol.
-- **[LiquiDash](https://github.com/shivanshu814/LiquiDash)** · JavaScript — Smart contracts, TypeScript SDK, and dashboard for a Liquity-style governance-free borrowing protocol (interest-free ETH-backed loans).
-- **[npm-uninstall-unused](https://github.com/shivanshu814/npm-uninstall-unused)** · JavaScript — CLI to detect and remove unused npm dependencies across single projects and monorepos.
-- **[cursor-storage-reset](https://github.com/shivanshu814/cursor-storage-reset)** · Python — Cross-platform CLI to safely reset Cursor telemetry IDs, with atomic writes.
+- **[SolSyncer](https://github.com/shivanshu814/SolSyncer)** — TypeScript. Bridges Solana on-chain events with off-chain job execution using BullMQ.
+- **[dreamingai-mcp-server](https://github.com/shivanshu814/dreamingai-mcp-server)** — TypeScript. MCP server exposing AI assistant capabilities through the Model Context Protocol.
+- **[LiquiDash](https://github.com/shivanshu814/LiquiDash)** — JavaScript. Smart contracts, SDK, and dashboard for an ETH-backed borrowing protocol.
+- **[npm-uninstall-unused](https://github.com/shivanshu814/npm-uninstall-unused)** — JavaScript. CLI for detecting and removing unused npm dependencies across projects and monorepos.
+- **[cursor-storage-reset](https://github.com/shivanshu814/cursor-storage-reset)** — Python. Cross-platform utility for safely resetting Cursor telemetry identifiers.
+
+## Engineering Philosophy
+
+- Understand the hardware, not just the abstraction.
+- Measure performance instead of assuming.
+- Prefer predictable systems over unnecessary complexity.
+- Design for failure, concurrency, and recovery.
+- Optimize for correctness before optimization.
+- Understand the trade-offs behind every engineering decision.
+
+## Background
+
+5+ years of software engineering experience across fintech, backend infrastructure, distributed systems, Web3, and AI applications.
+
+B.Tech in Computer Science · AI/ML Diploma · M.S. in AI/ML
+
+CGPA: 9.3/10 · Amazon ML Summer School · Certified Network Defender · 4★ CodeChef
 
 ## Writing
 
-I write about systems, fintech infrastructure, and lessons from production on [Medium](https://medium.com/@shivanshupathak814).
+I write about software engineering, fintech infrastructure, distributed systems, and lessons from building production software.
 
-<br/>
+[Read my articles on Medium](https://medium.com/@shivanshupathak814)
+
+---
 
 <div align="center">
-<sub>Building systems that are reliable, observable, and built to last.</sub>
+
+**Building systems where performance, correctness, and reliability matter.**
+
 </div>

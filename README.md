@@ -6,7 +6,7 @@ I build backend systems and infrastructure for fintech, financial applications, 
 
 My engineering interests are increasingly focused on the lower layers of software: memory management, concurrency, CPU architecture, networking, and performance optimization.
 
-Currently exploring the engineering behind high-frequency trading systems, quantitative infrastructure, and low-latency computing.
+Currently building the pieces of a trading stack from scratch in C++20: a market-data feed handler, a matching engine, and the lock-free primitives underneath them, each measured and tested under sanitizers.
 
 [LinkedIn](https://linkedin.com/in/shivanshu814) · [GitHub](https://github.com/shivanshu814) · [X](https://twitter.com/Shivanshu814) · [Medium](https://medium.com/@shivanshupathak814) · [Email](mailto:shivanshu814pathak@gmail.com)
 
@@ -21,20 +21,33 @@ Currently exploring the engineering behind high-frequency trading systems, quant
 - **Networking** — TCP/IP, UDP, WebSockets, and efficient message processing.
 - **Financial Infrastructure** — Fintech platforms, transaction processing, and trading-related systems.
 
+## Low-Latency Systems
+
+| Project | What it is | Highlights |
+|---|---|---|
+| **[Mercury](https://github.com/shivanshu814/Mercury)** | Market-data feed handler | Binary protocol parser at **100M+ msg/s**; gap detection, reorder ring and TCP recovery with an adaptive retransmit timeout; **10M msg/s** end to end over real UDP/TCP; exact recovery under loss, duplicates, reordering and bursts |
+| **[Aether](https://github.com/shivanshu814/Aether)** | Matching engine | Price-time priority order book, zero-allocation hot path, lock-free SPSC rings, deterministic event replay |
+| **[Atom](https://github.com/shivanshu814/Atom)** | Lock-free concurrency library | SPSC and MPSC queues built from atomics with every memory ordering justified, hazard pointers and epoch-based reclamation |
+
+```mermaid
+flowchart LR
+    EX[exchange feed<br/>UDP + TCP recovery] --> M[Mercury<br/>feed handler + book]
+    M -. market data .-> A[Aether<br/>matching engine]
+    AT[Atom<br/>lock-free queues] -. primitives .-> A
+```
+
 ## Current Research Interests
 
 I'm particularly interested in understanding how performance-critical systems are designed and optimized.
 
 Areas I'm exploring:
 
-- Low-latency C++ architecture
-- High-frequency trading infrastructure
+- Kernel-bypass networking and packet processing
+- CPU cache optimization, memory locality and branch behaviour
+- Lock-free data structures and memory reclamation
 - Limit order books and matching engines
-- CPU cache optimization and memory locality
-- Lock-free data structures
-- Market data processing
-- Network latency and packet processing
-- Quantitative trading infrastructure
+- Market data processing and recovery protocols
+- High-frequency trading and quantitative infrastructure
 
 ## Technical Stack
 
@@ -50,9 +63,9 @@ Areas I'm exploring:
 | Web3 | Solana, Anchor, Rust, Web3.js |
 | AI / ML | PyTorch, OpenAI APIs, Anthropic APIs |
 
-## Selected Open Source
+## Other Open Source
 
-A selection of tools and systems I've developed:
+Tools and products I've built:
 
 - **[SolSyncer](https://github.com/shivanshu814/SolSyncer)** — TypeScript. Bridges Solana on-chain events with off-chain job execution using BullMQ.
 - **[dreamingai-mcp-server](https://github.com/shivanshu814/dreamingai-mcp-server)** — TypeScript. MCP server exposing AI assistant capabilities through the Model Context Protocol.

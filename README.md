@@ -1,141 +1,86 @@
-# Shivanshu Pathak
+<div align="center">
 
-### Software Engineer · C++ & Go · Low-Latency Systems · Distributed Systems · Performance Engineering
+# Hi, I'm Shivanshu 👋
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-shivanshu814-0A66C2?logo=linkedin&logoColor=white)](https://linkedin.com/in/shivanshu814)
-[![X](https://img.shields.io/badge/X-@Shivanshu814-000000?logo=x&logoColor=white)](https://twitter.com/Shivanshu814)
-[![Medium](https://img.shields.io/badge/Medium-articles-000000?logo=medium&logoColor=white)](https://medium.com/@shivanshupathak814)
-[![Website](https://img.shields.io/badge/Website-shivanshu814.vercel.app-111111?logo=vercel&logoColor=white)](https://shivanshu814.vercel.app)
-[![Email](https://img.shields.io/badge/Email-contact-D14836?logo=gmail&logoColor=white)](mailto:shivanshu814pathak@gmail.com)
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&width=600&lines=Low-latency+systems+in+C%2B%2B20;Market+data+%C2%B7+Matching+engines+%C2%B7+Lock-free;Measure.+Prove.+Then+make+it+fast." alt="Low-latency systems in C++20" />
 
-I build backend systems and infrastructure for fintech, financial applications and distributed
-platforms, with 5+ years across fintech, backend infrastructure, Web3 and AI applications.
+**Software Engineer · C++ & Go · Low-Latency Systems · Fintech**
 
-My work now goes down the stack: memory layout, concurrency, CPU caches, networking and
-measurement. I'm building the parts of a trading system from scratch in C++20: a market-data
-feed handler, a matching engine, and the lock-free primitives underneath them. Each is
-benchmarked, tested against a reference implementation, and run under sanitizers in CI.
+[![Profile views](https://komarev.com/ghpvc/?username=shivanshu814&style=for-the-badge&color=58a6ff&label=PROFILE+VIEWS)](https://github.com/shivanshu814)
+[![Followers](https://img.shields.io/github/followers/shivanshu814?style=for-the-badge&logo=github&label=Follow&color=24292e)](https://github.com/shivanshu814?tab=followers)
 
----
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/shivanshu814)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/Shivanshu814)
+[![Medium](https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@shivanshupathak814)
+[![Website](https://img.shields.io/badge/Website-111111?style=for-the-badge&logo=vercel&logoColor=white)](https://shivanshu814.vercel.app)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shivanshu814pathak@gmail.com)
 
-## Low-Latency Systems
+</div>
 
-### [Mercury](https://github.com/shivanshu814/Mercury): market-data feed handler
+**5+ years in fintech backends**, now building a **trading stack from scratch in C++20**: benchmarked, checked against reference implementations, and run under sanitizers.
 
-Receives a sequenced binary exchange feed over UDP and delivers every message exactly once and in
-order despite loss, duplicates, reordering and bursts. Gaps are recovered over TCP with an
-adaptive retransmit timeout, and an order-by-order book is kept for every instrument.
+### 🚀 Featured
 
-| | Result |
-|---|---|
-| Protocol parse | **104–111M msg/s**, ~9 ns/msg |
-| Sequencer fast path | 226–381M msg/s |
-| Sequencer + decode + order book | 33–40M msg/s |
-| End to end over real UDP/TCP (Linux) | **10.1M msg/s**, 100% of datagrams received |
-| Recovery under 9 impairment profiles | **exact**: stream digest and book checksum match the exchange |
+<table>
+<tr>
+<td width="33%" valign="top">
 
-### [Aether](https://github.com/shivanshu814/Aether): matching engine
+#### [☿ Mercury](https://github.com/shivanshu814/Mercury)
+Market-data feed handler
 
-A miniature exchange: price-time priority matching, one book per instrument, zero allocations on
-the hot path, and deterministic replay that checks every run hash-for-hash.
+- Parse at **111M msg/s**
+- **10.1M msg/s** over real UDP/TCP
+- **Exact** recovery under loss and bursts
 
-| | Result |
-|---|---|
-| Engine, single thread | **63M commands/s**, p99 83 ns, p99.9 167 ns |
-| Against a `std::map` reference book | 15× throughput, ~20× lower p99.9 |
-| Threaded pipeline (gateway, engine, publisher) | 27.6M commands/s |
-| Sharded by instrument, 8 threads | ~270M commands/s |
+[![Stars](https://img.shields.io/github/stars/shivanshu814/Mercury?style=social)](https://github.com/shivanshu814/Mercury)
 
-### [Atom](https://github.com/shivanshu814/Atom): lock-free concurrency library
+</td>
+<td width="33%" valign="top">
 
-SPSC, MPSC and MPMC queues built from atomics, with every memory ordering written out and
-justified, plus a Treiber stack with hazard-pointer and epoch-based reclamation. Benchmarked
-against a mutex queue, including the cases where lock-free loses.
+#### [🜁 Aether](https://github.com/shivanshu814/Aether)
+Matching engine
 
-| | Result |
-|---|---|
-| Vyukov MPSC, 2–7 producers | 1.6–2.5× a mutex queue |
-| Tail latency, 4 producers | p99 1.1 µs, against 2.4 ms for the mutex queue |
-| Bounded MPMC ring, 1 producer | 97M items/s |
+- **63M commands/s** on one thread
+- p99 **83 ns**
+- Zero-allocation hot path
 
-### How they fit together
+[![Stars](https://img.shields.io/github/stars/shivanshu814/Aether?style=social)](https://github.com/shivanshu814/Aether)
+
+</td>
+<td width="33%" valign="top">
+
+#### [⚛ Atom](https://github.com/shivanshu814/Atom)
+Lock-free concurrency library
+
+- MPSC **2.5×** a mutex queue
+- p99 **1.1 µs** vs **2.4 ms**
+- Hazard pointers and epochs
+
+[![Stars](https://img.shields.io/github/stars/shivanshu814/Atom?style=social)](https://github.com/shivanshu814/Atom)
+
+</td>
+</tr>
+</table>
 
 ```mermaid
 flowchart LR
-    EX["Exchange feed<br/>UDP + TCP recovery"] --> M["Mercury<br/>feed handler + book"]
-    GW["Order entry"] --> A["Aether<br/>matching engine"]
-    A -. market data .-> EX
-    AT["Atom<br/>lock-free queues"] -. primitives .-> A
+    EX["📡 Exchange feed"] --> M["☿ Mercury"]
+    OE["📝 Orders"] --> A["🜁 Aether"]
+    AT["⚛ Atom"] -. lock-free queues .-> A
 ```
 
-What all three share:
-- Measure before claiming: medians, latency histograms, and saved benchmark output.
-- Check against an oracle: reference implementations, stream digests, golden hashes.
-- Run under ASan, UBSan and TSan on GCC and Clang, on Linux and macOS.
+### 🛠️ Stack
 
----
+<img src="https://skillicons.dev/icons?i=cpp,go,rust,ts,python,linux,cmake,postgres,redis,kafka,docker,kubernetes,aws,terraform&theme=dark" alt="C++, Go, Rust, TypeScript, Python, Linux, CMake, PostgreSQL, Redis, Kafka, Docker, Kubernetes, AWS, Terraform" />
 
-## Engineering Focus
+### 📦 More projects
 
-- **Systems programming:** C++, memory management, data structures and operating systems.
-- **Performance engineering:** CPU cache behaviour, branch prediction, profiling, allocation-free hot paths.
-- **Concurrency:** atomics and memory ordering, lock-free structures, safe memory reclamation.
-- **Networking:** UDP/TCP, packet processing, sequencing and gap recovery.
-- **Distributed systems:** event-driven architectures, fault tolerance, idempotency, reliable processing.
-- **Financial infrastructure:** order books, matching, market data, transaction processing.
-
-## Exploring Next
-
-- Kernel-bypass networking and NIC timestamping
-- Snapshot and recovery channels for order-book state
-- Cache-aware data layouts and branchless hot paths
-- Quantitative trading infrastructure
-
-## Technical Stack
-
-| Area | Technologies |
-|---|---|
-| Languages | C++, Go, TypeScript, Python, Rust |
-| Systems | Linux, CMake, sanitizers, multithreading, atomics, memory management |
-| Backend | Go, Node.js, FastAPI, NestJS |
-| Networking | TCP/IP, UDP, WebSockets, REST |
-| Databases | PostgreSQL, Redis, MongoDB |
-| Messaging | Kafka, BullMQ |
-| Infrastructure | AWS, Docker, Kubernetes, Terraform, GitHub Actions |
-| Web3 | Solana, Anchor, Web3.js |
-| AI / ML | PyTorch, OpenAI APIs, Anthropic APIs |
-
-## Other Open Source
-
-- **[SolSyncer](https://github.com/shivanshu814/SolSyncer)** (TypeScript): bridges Solana on-chain events with off-chain job execution using BullMQ.
-- **[dreamingai-mcp-server](https://github.com/shivanshu814/dreamingai-mcp-server)** (TypeScript): MCP server exposing AI assistant capabilities through the Model Context Protocol.
-- **[LiquiDash](https://github.com/shivanshu814/LiquiDash)** (JavaScript): smart contracts, SDK and dashboard for an ETH-backed borrowing protocol.
-- **[npm-uninstall-unused](https://github.com/shivanshu814/npm-uninstall-unused)** (JavaScript): CLI that finds and removes unused npm dependencies across projects and monorepos.
-- **[cursor-storage-reset](https://github.com/shivanshu814/cursor-storage-reset)** (Python): cross-platform utility for safely resetting Cursor telemetry identifiers.
-
-## Engineering Philosophy
-
-- Understand the hardware, not just the abstraction.
-- Measure performance instead of assuming it.
-- Correctness first, then speed, and prove both.
-- Design for failure, concurrency and recovery.
-- Prefer predictable systems over clever ones.
-- Report the trade-offs, including where the fast version loses.
-
-## Background
-
-- B.Tech in Computer Science · AI/ML Diploma · M.S. in AI/ML
-- CGPA 9.3/10 · Amazon ML Summer School · Certified Network Defender · 4★ CodeChef
-
-## Writing
-
-I write about software engineering, fintech infrastructure, distributed systems and lessons from
-building production software: [articles on Medium](https://medium.com/@shivanshupathak814).
+[SolSyncer](https://github.com/shivanshu814/SolSyncer) · [dreamingai-mcp-server](https://github.com/shivanshu814/dreamingai-mcp-server) · [LiquiDash](https://github.com/shivanshu814/LiquiDash) · [npm-uninstall-unused](https://github.com/shivanshu814/npm-uninstall-unused) · [cursor-storage-reset](https://github.com/shivanshu814/cursor-storage-reset)
 
 ---
 
 <div align="center">
 
-**Building systems where performance, correctness and reliability matter.**
+⭐ **Found something useful? Star a repo and [follow me](https://github.com/shivanshu814?tab=followers) for more low-latency C++.**
 
 </div>

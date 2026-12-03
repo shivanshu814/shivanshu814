@@ -1,6 +1,6 @@
 ## Shivanshu Pathak
 
-**Software engineer. I build low-latency trading infrastructure in C++20, and backend systems for fintech.**
+**Backend engineer at an NSE/BSE stockbroker (Go). I build low-latency trading infrastructure in C++20.**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://linkedin.com/in/shivanshu814)
 [![X](https://img.shields.io/badge/X-000000?logo=x&logoColor=white)](https://twitter.com/Shivanshu814)
@@ -10,8 +10,8 @@
 [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:shivanshu814pathak@gmail.com)
 ![Profile views](https://komarev.com/ghpvc/?username=shivanshu814&color=555555&label=views)
 
-I've spent 5+ years on fintech backends: transaction processing, distributed and event-driven
-services. I'm now building the core of a trading system from first principles. My rule for each
+Four years on fintech backends: brokerage, derivatives, crypto accounting and payments. I'm now
+building the core of a trading system from first principles in C++20. My rule for each
 component: state what it guarantees, prove it against a reference implementation, and only then
 make it fast, with every number reproducible.
 
@@ -29,6 +29,16 @@ flowchart LR
     GW["Order entry"] --> A["Aether<br/>matching · replay"]
     AT["Atom<br/>SPSC/MPSC queues · reclamation"] -. inter-thread hand-off .-> A
 ```
+
+### Experience
+
+| | |
+|---|---|
+| **Pace Stock Broking** (Pocketful)<br/><sub>Specialist Backend Engineer · Jul 2026 – now</sub> | Go services for the partner and franchise platform of an NSE/BSE broker: RBAC and client hierarchy, session security, ClickHouse brokerage reporting reconciled against back-office data, alerting, and production incident response on Kubernetes |
+| **Kryptos**<br/><sub>Software Engineer II · Dec 2023 – Jun 2026</sub> | Exchange and multi-chain connectors (CCXT; Solana, EVM, Cardano, UTXO) over Pub/Sub, an NLP transaction classifier at 94% production accuracy, sub-16 ms ledger queries, CARF/DAC8 compliance reporting |
+| **BWLabs / Baskt**<br/><sub>Founding Engineer · Feb 2024 – Sep 2025</sub> | Pre-trade risk service for a derivatives platform, an 18-stream Redis Streams event bus with dead-letter queues and circuit breakers, an Anchor/Rust program for the trading lifecycle |
+| **Mantle**<br/><sub>Software Engineer · Aug 2023 – Jul 2024</sub> | Concurrent Go microservices, and a payments backend on a double-entry ledger with idempotent settlement |
+| **Touch Computing**<br/><sub>Co-founder & CTO · Jan 2023 – Apr 2026</sub> | TouchOS, a browser-based cloud OS with VM orchestration |
 
 ### Design notes
 
@@ -64,4 +74,4 @@ The write-ups are where the decisions and trade-offs live:
 
 ---
 
-<sub>B.Tech CS · M.S. AI/ML · Amazon ML Summer School · Certified Network Defender · 4★ CodeChef. Open to senior backend and low-latency systems roles. If one of these repos helps you, a ⭐ helps others find it.</sub>
+<sub>B.Tech CSE, Bennett University (CGPA 9.3/10) · M.S. AI/ML, LJMU (in progress) · Diploma ML/AI, IIIT Bangalore · Amazon ML Summer School · Certified Network Defender · 4★ CodeChef<br/>Open to senior backend and low-latency systems roles. If one of these repos helps you, a ⭐ helps others find it.</sub>

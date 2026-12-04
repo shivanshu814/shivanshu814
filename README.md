@@ -1,6 +1,6 @@
 ## Shivanshu Pathak
 
-**Backend engineer at an NSE/BSE stockbroker (Go). I build low-latency trading infrastructure in C++20.**
+**I build low-latency trading infrastructure in C++20.**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://linkedin.com/in/shivanshu814)
 [![X](https://img.shields.io/badge/X-000000?logo=x&logoColor=white)](https://twitter.com/Shivanshu814)
@@ -34,8 +34,7 @@ flowchart LR
 
 | | |
 |---|---|
-| **Pace Stock Broking** (Pocketful)<br/><sub>Specialist Backend Engineer · Jul 2026 – now</sub> | Go services for the partner and franchise platform of an NSE/BSE broker: RBAC and client hierarchy, session security, ClickHouse brokerage reporting reconciled against back-office data, alerting, and production incident response on Kubernetes |
-| **Kryptos**<br/><sub>Software Engineer II · Dec 2023 – Jun 2026</sub> | Exchange and multi-chain connectors (CCXT; Solana, EVM, Cardano, UTXO) over Pub/Sub, an NLP transaction classifier at 94% production accuracy, sub-16 ms ledger queries, CARF/DAC8 compliance reporting |
+| **Kryptos**<br/><sub>Software Engineer II · Dec 2023 – Now</sub> | Exchange and multi-chain connectors (CCXT; Solana, EVM, Cardano, UTXO) over Pub/Sub, an NLP transaction classifier at 94% production accuracy, sub-16 ms ledger queries, CARF/DAC8 compliance reporting |
 | **BWLabs / Baskt**<br/><sub>Founding Engineer · Feb 2024 – Sep 2025</sub> | Pre-trade risk service for a derivatives platform, an 18-stream Redis Streams event bus with dead-letter queues and circuit breakers, an Anchor/Rust program for the trading lifecycle |
 | **Mantle**<br/><sub>Software Engineer · Aug 2023 – Jul 2024</sub> | Concurrent Go microservices, and a payments backend on a double-entry ledger with idempotent settlement |
 | **Touch Computing**<br/><sub>Co-founder & CTO · Jan 2023 – Apr 2026</sub> | TouchOS, a browser-based cloud OS with VM orchestration |

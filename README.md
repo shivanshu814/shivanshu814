@@ -54,6 +54,15 @@ The write-ups are where the decisions and trade-offs live:
 - **Failure is a design input.** Loss, retries, backpressure and recovery are specified up front, not patched later.
 - **Readable history.** Small PRs, CI on GCC and Clang with sanitizers, and commit messages that explain why.
 
+
+### LeetCode & Problem Solving
+
+I regularly practice Data Structures and Algorithms to strengthen problem-solving skills and improve my understanding of algorithms, complexity, and efficient solutions.
+
+[![LeetCode](https://img.shields.io/badge/LeetCode-Shivanshu--Pathak-orange?logo=leetcode&logoColor=white)](https://leetcode.com/u/Shivanshu-Pathak/)
+
+![LeetCode Stats](https://leetcard.jacoblin.cool/Shivanshu-Pathak?theme=dark&font=Ubuntu&ext=heatmap)
+
 ### Stack
 
 **Daily:** C++20, Go, TypeScript, Python, Linux, CMake, PostgreSQL, Redis, Kafka, Docker, Kubernetes, AWS, Terraform
